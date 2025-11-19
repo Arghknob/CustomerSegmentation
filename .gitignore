@@ -1,0 +1,7 @@
+FINAL_PPT/
+PPT/
+venv/
+final_ppt/
+ppt/
+__pycache__/
+*.pyc
